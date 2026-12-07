@@ -1,6 +1,6 @@
 # Fawaz Sobowale Portfolio
 
-Portfolio for Fawaz Sobowale, an AI/ML engineer based in Lagos, Nigeria. Showcases document intelligence, ML inference, workflow automation, and Python backend systems.
+Portfolio for Fawaz Sobowale, an AI/ML and software engineer. Includes independent projects in document intelligence, ML inference, AI automation, and backend systems.
 
 ## Website
 
@@ -34,7 +34,7 @@ Open http://localhost:8000. No build or package installation is required.
 - `index.js`: mobile navigation, active section links, and optional animations.
 - `assets/`: portrait, project screenshots, and downloadable résumé and CV.
 
-Fonts, icons, and optional GSAP animations use external CDNs. All four projects and their links remain visible without JavaScript or GSAP. The résumé download is one page; the full CV is two pages. Both use professional filenames. The previous résumé asset path serves the current résumé for existing bookmarks.
+Fonts, icons, and optional GSAP animations use external CDNs. All four projects and their links remain visible without JavaScript or GSAP. The résumé and CV are downloadable from the site. Before publishing this update, compare those PDF assets against the latest approved career documents and replace any outdated versions; do not assume the files in the repository are current.
 
 ## Publishing and rollback
 
